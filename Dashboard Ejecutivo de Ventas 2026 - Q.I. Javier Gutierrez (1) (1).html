@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Ejecutivo de Ventas 2026 - Q.I. Javier Gutierrez</title>
+    <link rel="stylesheet" href="mejoras.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Dashboard Ejecutivo de Ventas 2026 - Q.I. Javier Gutierrez</h1>
+ 
+    <div class="tabs" role="tablist">
+        <button class="tab-button active" role="tab" aria-selected="true" aria-controls="anual" data-target="anual">1. Volumen Acumulado Anual</button>
+        <button class="tab-button" role="tab" aria-selected="false" aria-controls="mensual" data-target="mensual">2. Tendencia y Comparativo</button>
+        <button class="tab-button" role="tab" aria-selected="false" aria-controls="mayo" data-target="mayo">3. Desglose Mayo</button>
+        <button class="tab-button" role="tab" aria-selected="false" aria-controls="top-mensual" data-target="top-mensual">4. Top Mensual</button>
+        <button class="tab-button" role="tab" aria-selected="false" aria-controls="herramientas" data-target="herramientas">5. Herramientas</button>
+        <button class="tab-button" role="tab" aria-selected="false" aria-controls="comparativos" data-target="comparativos">6. Comparativos</button>
+        <button class="tab-button" role="tab" aria-selected="false" aria-controls="analisis-dinamico" data-target="analisis-dinamico">7. Análisis Dinámico</button>
+    </div>
+
+    <!-- 1. Volumen Acumulado Anual (todo se calcula desde el dataset) -->
+    <div id="anual" class="tab-content active" role="tabpanel">
+        <div class="total-anual-container">
+            <h2>Volumen Facturado Acumulado (Sin IVA)</h2>
+            <div class="monto-gigante" id="montoAnual">$0</div>
+            <p class="sub" id="rangoAnual"></p>
+        </div>
+        <div class="titulo-seccion">Top 3 Clientes del Año</div>
+        <div class="summary-cards">
+            <div class="card c-verde"><h3 id="anual-c1-nombre"></h3><p id="anual-c1-monto"></p></div>
+            <div class="card c-amarillo"><h3 id="anual-c2-nombre"></h3><p id="anual-c2-monto"></p></div>
+            <div class="card c-morado"><h3 id="anual-c3-nombre"></h3><p id="anual-c3-monto"></p></div>
+        </div>
+    </div>
+
+    <!-- 2. Tendencia y Comparativo de vendedores -->
+    <div id="mensual" class="tab-content" role="tabpanel">
+        <div class="titulo-seccion">Tendencia de Facturación y Comparativo de Vendedores</div>
+
+        <div class="tendencia-opciones">
+            <div class="segmentado" role="group" aria-label="Periodo">
+                <button type="button" data-periodo="2026" class="activo">2026</button>
+                <button type="button" data-periodo="todo">Desde Ago '25</button>
+            </div>
+            <button type="button" id="btnComparar">👥 Comparar con Carlos y Aarón</button>
+        </div>
+
+        <div class="vdt-controles">
+            <button id="btnPlay" type="button">▶ Reproducir</button>
+            <button id="btnReset" type="button">🔄 Reiniciar</button>
+            <input type="range" id="videoTimeline" min="0" max="9" value="9" step="any" aria-label="Línea de tiempo">
+            <span id="timelineLabel"></span>
+            <select id="velocidadVdt" aria-label="Velocidad"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+        </div>
+
+        <div class="svg-container svg-vdt" id="contenedor-svg">
+            <div id="tooltip-svg" class="tooltip-punto"></div>
+            <svg id="svgTendencia" viewBox="-85 85 1085 375" role="img" aria-label="Facturación mensual por vendedor"></svg>
+        </div>
+        <p class="nota" id="notaEscala"></p>
+        <p class="nota" id="acumVdt"></p>
+        <div class="leyenda-vdt" id="leyendaVdt"></div>
+        <p class="nota">Haz clic en un vendedor para sumarlo o quitarlo de la gráfica.</p>
+    </div>
+
+    <!-- 3. Desglose Mayo -->
+    <div id="mayo" class="tab-content" role="tabpanel">
+        <div class="titulo-seccion">Facturación Atípica - Mayo 2026</div>
+        <div class="chart-box">
+            <div class="donut-container">
+                <div class="donut-chart">
+                    <div class="donut-hole">
+                        <span id="mayoTotal">$0</span>
+                        <small>Total Mayo</small>
+                    </div>
+                </div>
+                <div class="legend">
+                    <div class="legend-item">
+                        <div class="color-box rojo"></div>
+                        <div>Grupo (Kekén, Xcanatún, SIT)<span class="legend-sub" id="mayoGrupo"></span></div>
+                    </div>
+                    <div class="legend-item">
+                        <div class="color-box gris"></div>
+                        <div>Resto del Mes<span class="legend-sub" id="mayoResto"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Top Mensual -->
+    <div id="top-mensual" class="tab-content" role="tabpanel">
+        <p class="instruccion">&#9432; Selecciona la barra de cualquier mes para visualizar a sus 3 principales clientes.</p>
+        <div class="bars-container" id="barras" role="group" aria-label="Facturación por mes"></div>
+        <div class="titulo-seccion sep" id="tituloClientes"></div>
+        <div class="summary-cards">
+            <div class="card c-rojo"><h3 id="cliente1-nombre"></h3><p id="cliente1-monto"></p></div>
+            <div class="card c-azul"><h3 id="cliente2-nombre"></h3><p id="cliente2-monto"></p></div>
+            <div class="card c-morado"><h3 id="cliente3-nombre"></h3><p id="cliente3-monto"></p></div>
+        </div>
+    </div>
+
+    <!-- 5. Herramientas -->
+    <div id="herramientas" class="tab-content" role="tabpanel">
+        <div class="titulo-seccion">Herramientas Operativas</div>
+        <div class="carousel-wrapper">
+            <button class="carousel-btn prev-btn" aria-label="Anterior">&#10094;</button>
+            <div class="carousel-track">
+                <div class="carousel-slide"><video controls preload="metadata"><source src="video/MUESTRA.mp4" type="video/mp4"></video></div>
+                <div class="carousel-slide"><video controls preload="metadata"><source src="video/liebre.mp4" type="video/mp4"></video></div>
+                <div class="carousel-slide"><video controls preload="metadata"><source src="video/lavable.mp4" type="video/mp4"></video></div>
+            </div>
+            <button class="carousel-btn next-btn" aria-label="Siguiente">&#10095;</button>
+        </div>
+        <p class="nota">Desliza para ver más videos formativos.</p>
+    </div>
+
+    <!-- 6. Comparativos -->
+    <div id="comparativos" class="tab-content" role="tabpanel">
+        <div class="titulo-seccion">Comparativos Visuales y Técnicos</div>
+
+        <div class="carousel-wrapper carousel-imagenes">
+            <button class="carousel-btn prev-btn" aria-label="Anterior">&#10094;</button>
+            <div class="carousel-track">
+                <div class="carousel-slide"><img src="imagen/comparativorp6.png" alt="Comparativo 1" loading="lazy"></div>
+                <div class="carousel-slide"><img src="imagen/VelmarVsCupe.png" alt="Comparativo 2" loading="lazy"></div>
+                <div class="carousel-slide"><img src="imagen/Pro1000VsOsel.png" alt="Comparativo 3" loading="lazy"></div>
+                <div class="carousel-slide"><img src="imagen/VulcanVsSigmarine28.png" alt="Comparativo 4" loading="lazy"></div>
+            </div>
+            <button class="carousel-btn next-btn" aria-label="Siguiente">&#10095;</button>
+        </div>
+
+        <div class="comparativa-container">
+            <div class="comp-header">
+                <div class="comp-logo-box"><img src="imagen/logocomex.jpg" alt="Logo Comex" class="comp-logo"></div>
+                <div class="comp-vs-badge">VS</div>
+                <div class="comp-logo-box"><img src="imagen/logosherwin.png" alt="Logo Sherwin Williams" class="comp-logo"></div>
+            </div>
+
+            <div class="comp-body">
+                <div class="comp-producto">
+                    <div class="comp-lata-img"><img src="imagen/latarp6.png" alt="Lata RP-6"></div>
+                    <h3 class="comp-prod-nombre">RP-6</h3>
+                </div>
+
+                <div class="comp-tabla-wrapper">
+                    <div class="comp-fila" data-desc="Área teórica que puede cubrir un litro aplicado a 1 mil de espesor seco. Mayor cobertura representa mayor rendimiento por litro.">
+                        <span class="comp-valor-izq mejor-opcion">27.58 m2 / L <span class="badge-mejor">Mejor</span></span>
+                        <span class="comp-propiedad">Rendimiento m2 (1 mils secos)</span>
+                        <span class="comp-valor-der">16.9 m2 / L</span>
+                    </div>
+                    <div class="comp-fila" data-desc="Rendimiento práctico estimado en condiciones reales de aplicación a un espesor industrial estándar de 3 mils.">
+                        <span class="comp-valor-izq mejor-opcion">6.89 m2 / L <span class="badge-mejor">Mejor</span></span>
+                        <span class="comp-propiedad">Rendimiento a (3 mils secos)</span>
+                        <span class="comp-valor-der">4.97 m2 / L</span>
+                    </div>
+                    <div class="comp-fila" data-desc="Tiempo requerido para que la película de recubrimiento seque superficialmente y evite adherencia de polvo.">
+                        <span class="comp-valor-izq">4 Hr a 32°C</span>
+                        <span class="comp-propiedad">Secado al tacto</span>
+                        <span class="comp-valor-der mejor-opcion">5 - 15 min <span class="badge-mejor">Mejor</span></span>
+                    </div>
+                    <div class="comp-fila" data-desc="Ventana de tiempo óptima para aplicar capas sucesivas de recubrimiento sin comprometer la adherencia.">
+                        <span class="comp-valor-izq">12 Hr a 32°C</span>
+                        <span class="comp-propiedad">Tiempo repintado</span>
+                        <span class="comp-valor-der mejor-opcion">4 horas <span class="badge-mejor">Mejor</span></span>
+                    </div>
+                    <div class="comp-fila" data-desc="Proporción de material que permanece sobre la superficie tras evaporarse los solventes. Mayor porcentaje reduce el riesgo de contracción y fallas.">
+                        <span class="comp-valor-izq mejor-opcion">70% <span class="badge-mejor">Mejor</span></span>
+                        <span class="comp-propiedad">Sólidos por Volumen</span>
+                        <span class="comp-valor-der">43.50%</span>
+                    </div>
+                    <div class="comp-fila" data-desc="Proporción volumétrica de los componentes (A y B) para iniciar el proceso químico de curado.">
+                        <span class="comp-valor-izq">1:1</span>
+                        <span class="comp-propiedad">Relación mezcla</span>
+                        <span class="comp-valor-der">4:1</span>
+                    </div>
+                    <div class="comp-fila" data-desc="Volumen total de mezcla líquida obtenido por cada kit comercial adquirido.">
+                        <span class="comp-valor-izq mejor-opcion">36 L <span class="badge-mejor">Mejor</span></span>
+                        <span class="comp-propiedad">Litros por KIT</span>
+                        <span class="comp-valor-der">18 L</span>
+                    </div>
+                    <div class="comp-fila destaque" data-desc="Inversión monetaria global necesaria para adquirir el kit completo de producto. ADVERTENCIA: El costo por KIT NO refleja por sí misma una medida de ahorro.">
+                        <span class="comp-valor-izq">$ 7,654.93</span>
+                        <span class="comp-propiedad">Costo por KIT</span>
+                        <span class="comp-valor-der alerta-opcion">$ 7,088.14 <span class="badge-alerta">Atención</span></span>
+                    </div>
+                    <div class="comp-fila destaque" data-desc="Costo resultante por cada litro de producto listo para ser aplicado en obra.">
+                        <span class="comp-valor-izq mejor-opcion">$ 212.64 <span class="badge-mejor">Mejor</span></span>
+                        <span class="comp-propiedad">Costo por litro</span>
+                        <span class="comp-valor-der">$ 393.79</span>
+                    </div>
+                    <div class="comp-fila destaque" data-desc="Costo final de aplicación por metro cuadrado considerando rendimiento real y espesor recomendado. Clave para el presupuesto global.">
+                        <span class="comp-valor-izq mejor-opcion">$ 30.86 <span class="badge-mejor">Mejor</span></span>
+                        <span class="comp-propiedad">Costo por m2</span>
+                        <span class="comp-valor-der">$ 79.55</span>
+                    </div>
+                </div>
+
+                <div class="comp-producto">
+                    <div class="comp-lata-img"><img src="imagen/latapromax.jpg" alt="Lata Promax"></div>
+                    <h3 class="comp-prod-nombre">PROMAX</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. Análisis Dinámico -->
+    <div id="analisis-dinamico" class="tab-content" role="tabpanel">
+        <div class="titulo-seccion">Centro de Analítica y Filtrado Dinámico</div>
+
+        <div class="filtros">
+            <div class="filtro">
+                <label for="filtroMesDinamico">Filtrar por Mes:</label>
+                <select id="filtroMesDinamico"><option value="">Todos los meses</option></select>
+            </div>
+            <div class="filtro">
+                <label for="filtroCuentaDinamico">Filtrar por Cliente / Cuenta:</label>
+                <select id="filtroCuentaDinamico"><option value="">Todas las cuentas</option></select>
+            </div>
+            <div class="filtro">
+                <label for="filtroTextoDinamico">Búsqueda (factura / producto):</label>
+                <input type="search" id="filtroTextoDinamico" autocomplete="off" placeholder="Ej. VINIMEX, 220-8159...">
+            </div>
+        </div>
+
+        <div class="summary-cards kpis">
+            <div class="card c-azul"><h3>Venta Total (Con IVA)</h3><p id="kpiDinamicoConIva">$0.00</p></div>
+            <div class="card c-verde"><h3>Venta Neta (Sin IVA)</h3><p id="kpiDinamicoSinIva">$0.00</p></div>
+            <div class="card c-rojo"><h3>Transacciones Filtradas</h3><p id="kpiDinamicoCount">0</p></div>
+        </div>
+
+        <div class="tabla-panel">
+            <div class="tabla-cab">
+                <h3>Detalle Analítico de Registros</h3>
+                <span id="contadorRegistrosDinamicos">Mostrando 0 registros</span>
+            </div>
+            <div class="tabla-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th><th scope="col">Fecha</th><th scope="col">Mes</th>
+                            <th scope="col">Cotización</th><th scope="col">Factura</th><th scope="col">Cuenta</th>
+                            <th scope="col" class="num">Monto (Con IVA)</th><th scope="col" class="num">Monto Sin IVA</th>
+                            <th scope="col">Producto / Observación</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaDinamicaBody"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="tabla-panel top-clientes-panel">
+            <div class="tabla-cab">
+                <h3>Ranking Anual de Clientes (Todo el Año)</h3>
+                <span id="contadorTopClientes">0 clientes</span>
+            </div>
+            <div class="tabla-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" class="num">#</th>
+                            <th scope="col">Cliente / Cuenta</th>
+                            <th scope="col" class="num">Transacciones</th>
+                            <th scope="col" class="num">Venta Total (Con IVA)</th>
+                            <th scope="col" class="num">Venta Neta (Sin IVA)</th>
+                            <th scope="col" class="num">% del Año</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaTopClientesBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="f.js"></script>
+</body>
+</html>
