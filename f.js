@@ -665,14 +665,21 @@ function construir(animar = false) {
                 );
                 g.append(nodoPropia);
             } else {
+                const bajoMeta = p.v < 100000;
                 const nodo = el('g', {
-                    class: 'punto-vendedor-hover',
+                    class: 'punto-vendedor-hover' + (bajoMeta ? ' punto-titilar-rojo' : ''),
                     transform: `translate(${p.x} ${p.y})`,
                     'data-nombre': s.nombre, 'data-mes': f.mes,
                     'data-val': fmt2(p.v)
                 });
                 nodo.append(
-                    el('circle', { r: RADIO_PUNTO, fill: s.color, stroke: '#fff', 'stroke-width': 3 }),
+                    el('circle', {
+                        class: bajoMeta ? 'aro-alerta' : '',
+                        r: RADIO_PUNTO,
+                        fill: s.color,
+                        stroke: bajoMeta ? '#e74c3c' : '#fff',
+                        'stroke-width': bajoMeta ? 4 : 3
+                    }),
                     el('image', { href: s.foto, x: -(RADIO_PUNTO - 2), y: -(RADIO_PUNTO - 2), width: (RADIO_PUNTO - 2) * 2, height: (RADIO_PUNTO - 2) * 2, preserveAspectRatio: 'xMidYMid slice', 'clip-path': 'url(#recorte-foto)' })
                 );
                 g.append(nodo);
