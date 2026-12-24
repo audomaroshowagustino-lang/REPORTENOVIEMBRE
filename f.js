@@ -262,8 +262,46 @@ const rawTransactions = [
     { id: 260, fecha: "27 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0787", cuenta: "ING JUAN YERVES", monto: 790.48, montoSinIva: 681.44, producto: "(VINIMEX 3 EN 1)" },
     { id: 261, fecha: "30 NOV 26", mes: "NOVIEMBRE", cotizacion: "220 - 12413", factura: "FICCXX - 6868", cuenta: "FREYCO MEXICO", monto: 8979.56, montoSinIva: 7741.0, producto: "(IMPERCOMEX 5 AÑOS)" },
     { id: 262, fecha: "30 NOV 26", mes: "NOVIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICCXX - 6870", cuenta: "ADSA", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0792", cuenta: "ING CARLOS CASTELLANOS", monto: 9930.0, montoSinIva: 8043.10, producto: "(SOLUTION PRO)" },
+{ id: 264, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0794", cuenta: "ING JUAN YERVES", monto: 9676.21, montoSinIva: 8341.51, producto: "(VINIMEX 3 EN 1)" },
+{ id: 265, fecha: "02 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0797", cuenta: "ING JUAN YERVES", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 266, fecha: "02 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0799", cuenta: "ESCOPICO", monto: 5540, montoSinIva: 4775.86, producto: "(PRO 1000)" },
+{ id: 267, fecha: "02 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12460", factura: "TC # - 0800", cuenta: "CONTADOR ALFONZO DOMINGUEZ", monto: 974.40, montoSinIva: 840.0, producto: "(SOLUTION PRO)" },
+{ id: 268, fecha: "03 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12456", factura: "TC # - 0817 & FICCX - 6940", cuenta: "COSTAMAYA  ", monto: 2661.0, montoSinIva: 2293.97, producto: "(SOLVENTE XILOL)" },
+{ id: 269, fecha: "03 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12481", factura: "TC # - 0807", cuenta: "ING JUAN YERVES", monto: 6450.79, montoSinIva: 5561.03, producto: "(VINIMEX 3 EN 1)" },
+{ id: 270, fecha: "04 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12456", factura: "TC # - 0810", cuenta: "DESARROLLOS PETRA", monto: 2668, montoSinIva: 2300, producto: "(VINIMEC CLASICA)" },
+{ id: 271, fecha: "05 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12480", factura: "FICCXX - 6908", cuenta: "DELGADO Y COMPAÑIA", monto: 9312.19, montoSinIva: 8027.75, producto: "(RP-6)" },
+{ id: 272, fecha: "05 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12455", factura: "FICCXX - 6909", cuenta: "ADSA", monto: 6710.37, montoSinIva: 5784.80, producto: "(PRACTIKA)" },
+{ id: 273, fecha: "05 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12399", factura: "FICCXX - 6910", cuenta: "ADSA", monto: 17353.60, montoSinIva: 14960.0, producto: "(SOLUTION PRO)(IMPER COMEX 5 AÑOS)" },
+{ id: 274, fecha: "07 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12505", factura: "FICCXX - 6932", cuenta: "DELGADO Y COMPAÑIA", monto: 7308.0, montoSinIva: 6300, producto: "(RA-28)" },
+{ id: 275, fecha: "07 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12499", factura: "TC # - 0814", cuenta: "ING EDUARDO [ALTABRISA51]", monto: 4433.94, montoSinIva: 3822.36, producto: "(SOLUTION PRO)(SELLADOR CLASICO)" },
+{ id: 276, fecha: "07 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12502", factura: "TC # - 0815", cuenta: "ING JUAN YERVES", monto: 1965.0, montoSinIva: 1693.97, producto: "(VINIMEX 3 EN 1)(HIGH TECH)(ACCESORIOS)" },
+{ id: 277, fecha: "09 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12537", factura: "TC # - 0822", cuenta: "FREYCO MEXICO", monto: 102.54, montoSinIva: 88.40, producto: "(DUREX MASTER)" },
+{ id: 278, fecha: "09 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12537", factura: "FICCXX - 6954", cuenta: "GRUPO PYRGOS", monto: 2030.25, montoSinIva: 1750.22, producto: "(ESMALTE)(THINNER)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+  
+{ id: 263, fecha: "01 DIC 26", mes: "DICIEMBRE", cotizacion: "  ", factura: "FICCXX - 6870", cuenta: "  ", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
 
-    
+
+
+
+
+
+
+
+
+
     
 ];
 
