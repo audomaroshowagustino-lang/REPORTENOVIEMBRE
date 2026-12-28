@@ -302,7 +302,7 @@ const rawTransactions = [
     { id: 301, fecha: "23 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12703", factura: "FICCX - 7041", cuenta: "DESARROLLOS PETRA", monto: 21334.0, montoSinIva: 18391.38, producto: "(VINIMEX CLASICA)" },
     { id: 302, fecha: "23 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12704", factura: "FICCXX - 7042", cuenta: "ALUPREMIER", monto: 6818.48, montoSinIva: 5878.0, producto: "(SIGMARINE 28)(FLASH COAT)" },
     { id: 303, fecha: "23 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12705", factura: "FICCXX - 7043", cuenta: "COLONOS TORRE 1", monto: 6218.48, montoSinIva: 5360.76, producto: "(HING TECH)(THINNER)" },
-    { id: 304, fecha: "26 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0865", cuenta: "ING JUAN YERVES", monto: 6504, montoSinIva: 5606.89, producto: "(PRO 1000)(ACCESORIOS)" },
+    { id: 304, fecha: "26 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0865", cuenta: "ING JUAN YERVES", monto: 6504, montoSinIva: 5606.90, producto: "(PRO 1000)(ACCESORIOS)" },
 ];
 
 
