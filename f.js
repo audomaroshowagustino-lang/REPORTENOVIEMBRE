@@ -303,6 +303,21 @@ const rawTransactions = [
     { id: 302, fecha: "23 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12704", factura: "FICCXX - 7042", cuenta: "ALUPREMIER", monto: 6818.48, montoSinIva: 5878.0, producto: "(SIGMARINE 28)(FLASH COAT)" },
     { id: 303, fecha: "23 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12705", factura: "FICCXX - 7043", cuenta: "COLONOS TORRE 1", monto: 6218.48, montoSinIva: 5360.76, producto: "(HING TECH)(THINNER)" },
     { id: 304, fecha: "26 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0865", cuenta: "ING JUAN YERVES", monto: 6504, montoSinIva: 5606.90, producto: "(PRO 1000)(ACCESORIOS)" },
+    { id: 305, fecha: "28 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12719", factura: "FICCXX - 7063", cuenta: "GRUPO PYRGOS", monto: 8352, montoSinIva: 7200, producto: "(VINIMEX CLASICA)" },
+    { id: 306, fecha: "28 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12720", factura: "TC # - 0869", cuenta: "GRUPO PYRGOS", monto: 5180.99, montoSinIva: 4466.37, producto: "(VINILICA ESSENTIAL)(SELLADOR CLASICO" },
+    { id: 307, fecha: "28 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12721", factura: "TC # - 0870", cuenta: "ING CARLOS CASTELLANOS", monto: 9326.40, montoSinIva: 8040, producto: "(SOLUTION PRO)" },
+    { id: 308, fecha: "28 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0871", cuenta: "ING CARLOS CASTELLANOS", monto: 960.0, montoSinIva: 827.59, producto: "(SOLUTION PRO)" },
+    { id: 309, fecha: "28 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12728", factura: "FICCXX - 7054", cuenta: "ALUMHER", monto: 7858.60, montoSinIva: 6774.66, producto: "(SOLUTION PRO)(VINIMEX CLASICA)(DUREX MASTER)(THINNER)(COMEX 100 TOTAL PET)(ACCESORIOS)" },
+    { id: 310, fecha: "28 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12729", factura: "FICCXX - 7055", cuenta: "FREYCO MEXICO", monto: 2351.81, montoSinIva: 2027.42, producto: "(COMEX 100 PRIMARIO)(TOP CEMENTO PLASTICO)" },
+    { id: 311, fecha: "28 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12724", factura: "FICCXX - 7056", cuenta: "FREYCO MEXICO", monto: 3753.76, montoSinIva: 3236, producto: "(IMPERMEABILIZANTE ESSENTIAL)" },
+    { id: 312, fecha: "28 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12731", factura: "TC # - 0872", cuenta: "NIEVES", monto: 238, montoSinIva: 205.17, producto: "(ACCESORIOS)" },
+    { id: 313, fecha: "29 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12735", factura: "TC # - 0874", cuenta: "CONSTRUET", monto: 3094, montoSinIva: 2667.24, producto: "(VINIMEX CLASICA)" },
+    { id: 314, fecha: "29 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12724", factura: "TC # - 0875", cuenta: "NIEVES", monto: 1757.89, montoSinIva: 1515.42, producto: "(IMPERMEABILIZANTE ESSENTIAL)" },
+    { id: 315, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12737", factura: "FICXX - 7065", cuenta: "ADSA", monto: 974.40, montoSinIva: 840, producto: "(IMPERCOMEX 5 AÑOS)" },
+    { id: 316, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12736", factura: "TC # - 0876", cuenta: "CONSTRUET", monto: 5336, montoSinIva: 4600, producto: "(VINIMEX CLASICA)" },
+    
+    
+    
 ];
 
 
