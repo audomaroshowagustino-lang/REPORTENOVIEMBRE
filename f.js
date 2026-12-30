@@ -316,6 +316,9 @@ const rawTransactions = [
     { id: 315, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12737", factura: "FICXX - 7065", cuenta: "ADSA", monto: 974.40, montoSinIva: 840, producto: "(IMPERCOMEX 5 AÑOS)" },
     { id: 316, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12736", factura: "TC # - 0876", cuenta: "CONSTRUET", monto: 5336, montoSinIva: 4600, producto: "(VINIMEX CLASICA)" },
     { id: 317, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICXX - 7066", cuenta: "FREYCO", monto: 1876.88, montoSinIva: 1618, producto: "(VINIMEX CLASICA)" },
+
+
+
     
     
     
