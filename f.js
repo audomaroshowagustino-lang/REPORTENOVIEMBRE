@@ -267,7 +267,7 @@ const rawTransactions = [
     { id: 265, fecha: "02 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0797", cuenta: "ING JUAN YERVES", monto: 606.0, montoSinIva: 522.41, producto: "(VINIMEX 3 EN 1)" },
     { id: 266, fecha: "02 DIC 26", mes: "DICIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0799", cuenta: "ESCOPICO", monto: 5540, montoSinIva: 4775.86, producto: "(PRO 1000)" },
     { id: 267, fecha: "02 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12460", factura: "TC # - 0800", cuenta: "CONTADOR ALFONZO DOMINGUEZ", monto: 974.40, montoSinIva: 840.0, producto: "(SOLUTION PRO)" },
-    { id: 268, fecha: "03 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12456", factura: "TC # - 0817 & FICCX - 6940", cuenta: "COSTAMAYA  ", monto: 2661.0, montoSinIva: 2293.97, producto: "(SOLVENTE XILOL)" },
+    { id: 268, fecha: "03 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12456", factura: "TC # - 0817 & FICCX - 6940", cuenta: "COSTAMAYA", monto: 2661.0, montoSinIva: 2293.97, producto: "(SOLVENTE XILOL)" },
     { id: 269, fecha: "03 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12481", factura: "TC # - 0807", cuenta: "ING JUAN YERVES", monto: 6450.79, montoSinIva: 5561.03, producto: "(VINIMEX 3 EN 1)" },
     { id: 270, fecha: "04 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12456", factura: "TC # - 0810", cuenta: "DESARROLLOS PETRA", monto: 2668, montoSinIva: 2300, producto: "(VINIMEC CLASICA)" },
     { id: 271, fecha: "05 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12480", factura: "FICCXX - 6908", cuenta: "DELGADO Y COMPAÑIA", monto: 9312.19, montoSinIva: 8027.75, producto: "(RP-6)" },
@@ -315,7 +315,7 @@ const rawTransactions = [
     { id: 314, fecha: "29 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12724", factura: "TC # - 0875", cuenta: "NIEVES", monto: 1757.89, montoSinIva: 1515.42, producto: "(IMPERMEABILIZANTE ESSENTIAL)" },
     { id: 315, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12737", factura: "FICXX - 7065", cuenta: "ADSA", monto: 974.40, montoSinIva: 840, producto: "(IMPERCOMEX 5 AÑOS)" },
     { id: 316, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12736", factura: "TC # - 0876", cuenta: "CONSTRUET", monto: 5336, montoSinIva: 4600, producto: "(VINIMEX CLASICA)" },
-    { id: 317, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICXX - 7066", cuenta: "FREYCO", monto: 1876.88, montoSinIva: 1618, producto: "(VINIMEX CLASICA)" },
+    { id: 317, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICXX - 7066", cuenta: "FREYCO MEXICO", monto: 1876.88, montoSinIva: 1618, producto: "(VINIMEX CLASICA)" },
     { id: 318, fecha: "30 DIC 26", mes: "DICIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICXX - 7069", cuenta: "COMERCIALIZADORA ABASTECEDORA RED", monto: 2135, montoSinIva: 1840.52, producto: "(U-21)" },    
 
 
