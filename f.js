@@ -297,7 +297,7 @@ const rawTransactions = [
     { id: 296, fecha: "19 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12639", factura: "FICCXX - 7010", cuenta: "GRUPO PYRGOS", monto: 4572.01, montoSinIva: 3941.39, producto: "(THINNER)(ACCESORIOS)" },
     { id: 297, fecha: "19 DIC 26", mes: "DICIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICCXX - 7015", cuenta: "COMERCIALIZADORA RUFRESA", monto: 734.40, montoSinIva: 633.10, producto: "(VINIMEX CLASICA)" },
     { id: 298, fecha: "18 DIC 26", mes: "DICIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICCXX - 7006", cuenta: "FREYCO MEXICO", monto: 1948.80, montoSinIva: 1680.0, producto: "(SOLUTION PRO)" },
-    { id: 299, fecha: "22 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12656", factura: "FICCXX - 7024", cuenta: "HBS DELLY", monto: 23904.0, montoSinIva: 20606.90, producto: "(AEROCOMEX)" },
+    { id: 299, fecha: "22 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12656", factura: "FICCXX - 7024", cuenta: "HBS DELLi", monto: 23904.0, montoSinIva: 20606.90, producto: "(AEROCOMEX)" },
     { id: 300, fecha: "22 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12599", factura: "TC # - 0589", cuenta: "NIEVES", monto: 5934.99, montoSinIva: 5116.37, producto: "(VINIMEX 3 EN 1)(ESSENTIAL)" },
     { id: 301, fecha: "23 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12703", factura: "FICCX - 7041", cuenta: "DESARROLLOS PETRA", monto: 21334.0, montoSinIva: 18391.38, producto: "(VINIMEX CLASICA)" },
     { id: 302, fecha: "23 DIC 26", mes: "DICIEMBRE", cotizacion: "220 - 12704", factura: "FICCXX - 7042", cuenta: "ALUPREMIER", monto: 6818.48, montoSinIva: 5878.0, producto: "(SIGMARINE 28)(FLASH COAT)" },
